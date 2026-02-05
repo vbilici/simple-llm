@@ -1,0 +1,20 @@
+[project]
+name = "simple-llm"
+version = "0.1.0"
+description = "Building an LLM from scratch for learning purposes"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "numpy",
+    "matplotlib",
+    "pytest",
+]
+
+[project.optional-dependencies]
+phase5 = [
+    "torch",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
